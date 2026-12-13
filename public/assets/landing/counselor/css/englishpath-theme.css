@@ -1,0 +1,66 @@
+/* Warna biru mengikuti palet Drezoc yang sudah menjadi template admin proyek. */
+.btn.btn-primary,
+.ftco-intro .intro.color-1,
+.ftco-intro .intro.color-2,
+.ftco-footer,
+.owl-theme .owl-dots .owl-dot.active span,
+.owl-theme .owl-dots .owl-dot:hover span {
+    background: #2c7be5;
+}
+
+.ftco-navbar-light .navbar-nav > .nav-item.active > a,
+.ftco-navbar-light .navbar-nav > .nav-item > a:hover,
+.heading-section .subheading,
+.block-7 .price .number,
+.block-7 .price sup,
+.block-7 .price sub,
+.tabulation .nav-pills .nav-link.active,
+.tabulation .nav-pills .nav-link:hover {
+    color: #2c7be5;
+}
+
+.ftco-navbar-light.scrolled .nav-item.active > a,
+.ftco-navbar-light.scrolled .nav-item > a:hover,
+.tabulation .nav-pills .nav-link.active {
+    border-color: #2c7be5;
+}
+
+/* Penyesuaian tata letak memakai komponen Counselor agar CTA tetap terbaca di desktop dan mobile. */
+.topbar-action {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 13px;
+    letter-spacing: 0.5px;
+}
+
+.topbar-action:hover {
+    color: #ffffff;
+}
+
+.hero-kicker {
+    display: inline-block;
+    margin-bottom: 16px;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.hero-note {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 14px;
+}
+
+.tabulation .tab-content .btn {
+    margin-top: 8px;
+}
+
+@media (max-width: 767.98px) {
+    .topbar-action {
+        padding: 8px 0;
+    }
+
+    .hero-kicker {
+        margin-top: 24px;
+    }
+}
